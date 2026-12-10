@@ -105,6 +105,9 @@
       '})(window, document, "clarity", "script", "fxakklxfbs");'
   );
 
+  // Amplitude (Analytics + Session Replay + Experiment) — see js/amplitude.js
+  injectScript('/js/amplitude.js');
+
   // Convert Experiences (A/B testing)
   injectScript('//cdn-4.convertexperiments.com/js/100412048-100412369.js');
 
